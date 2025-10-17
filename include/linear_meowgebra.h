@@ -1,0 +1,4 @@
+#ifndef LINEAR_MEOWGEBRA_H
+#define LINEAR_MEOWGEBRA_H
+
+#endif /* LINEAR_MEOWGEBRA_H */
